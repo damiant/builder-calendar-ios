@@ -1,0 +1,23 @@
+{
+    "command": "",
+    "serverUrl": "",
+    "allowedCommands": [
+        "npm *",
+        "pnpm *",
+        "yarn *",
+        "git diff *",
+        "git log *",
+        "git status *",
+        "echo *",
+        "cd *",
+        "find *",
+        "ls *",
+        "curl *",
+        "xcrun *",
+        "xcodebuild *",
+    ],
+    "repoIndexingConfig": {
+        "designSystems": [
+        ]
+    }
+}
